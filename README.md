@@ -1,4 +1,4 @@
-# SCIC Store - Next.js E-commerce Application
+# SCIC Store
 
 A simple e-commerce application built with Next.js 16 and Express.js, featuring public pages, authentication, and product management.
 
@@ -65,8 +65,8 @@ SCIC Store is a minimal e-commerce platform that demonstrates core web developme
    ```
 
 ### **Access the application**
-- Frontend: http://localhost:3000
-- API: http://localhost:3001
+- Frontend: [Vercel](https://devcat-scic12a10.vercel.app/)
+- API: [ExpressJS](https://scic-nextjs-server.vercel.app/)
 
 ## Route Summary
 
@@ -94,44 +94,6 @@ The Express.js server provides the following endpoints:
 - `POST /api/items` - Create new product (protected)
 - `GET /api/health` - Health check endpoint
 
-## Data Storage
-
-- Products are stored in `api/data.json` file for simplicity
-- New items are automatically added with incrementing IDs
-- The API handles both GET and POST operations with proper validation
-- Includes error handling and CORS support
-
-## Project Structure
-
-```
-scic-nextjs/
-├── src/
-│   ├── app/
-│   │   ├── items/
-│   │   │   ├── page.js          # Product listing
-│   │   │   ├── [id]/page.js     # Product details
-│   │   │   └── add/page.js      # Add product (protected)
-│   │   ├── login/page.js        # Authentication
-│   │   ├── layout.js            # Root layout
-│   │   └── page.js              # Landing page
-│   ├── components/
-│   │   ├── Navbar.js            # Navigation component
-│   │   ├── Footer.js            # Footer component
-│   │   ├── LoadingSkeleton.js   # Loading skeleton
-│   │   └── ui/
-│   │       ├── Toast.js         # Toast notification
-│   │       └── ToastProvider.js # Toast context
-│   └── lib/
-│       └── auth.js              # Authentication utilities
-├── api/                        # Separate API server
-│   ├── server.js                # Express API server
-│   ├── data.json                # Product data storage
-│   ├── package.json             # API dependencies
-│   └── README.md               # API documentation
-├── package.json                 # Main project dependencies
-└── README.md                   # Project documentation
-```
-
 ## Technologies Used
 
 - **Frontend:** Next.js 16, React 19, Tailwind CSS
@@ -139,13 +101,6 @@ scic-nextjs/
 - **Authentication:** Cookie-based sessions with js-cookie
 - **Styling:** Tailwind CSS v4
 - **HTTP Client:** Fetch API
-
-## Development Notes
-
-- The application uses mock authentication with hardcoded credentials
-- Product data is stored in memory on the Express server
-- Images are sourced from Unsplash for demonstration purposes
-- The API runs on port 3001 to avoid conflicts with Next.js dev server
 
 ## Build & Deployment
 
@@ -158,17 +113,3 @@ npm run build
 ```bash
 npm start
 ```
-
-### Deployment
-The application is ready for deployment on platforms like Vercel. For production:
-1. Deploy the Next.js frontend to Vercel
-2. Deploy the Express API server to a hosting service
-3. Update API endpoints in the frontend to use the production URL
-
-## Contributing
-
-This is a demonstration project. Feel free to fork and modify for learning purposes.
-
-## License
-
-This project is for educational purposes only.
