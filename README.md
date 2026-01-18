@@ -65,8 +65,8 @@ SCIC Store is a minimal e-commerce platform that demonstrates core web developme
    ```
 
 ### **Access the application**
-- Frontend: http://localhost:3000
-- API: http://localhost:3001
+- Frontend: [Vercel](https://devcat-scic12a10.vercel.app/)
+- API: [ExpressJS](https://scic-nextjs-server.vercel.app/)
 
 ## Route Summary
 
